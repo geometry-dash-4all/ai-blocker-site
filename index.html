@@ -1,99 +1,374 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI Blocker: Clean Web Search for Safari — Hide AI Overviews &amp; Classic Web (udm=14)</title>
-  <meta name="description" content="Hide Google AI Overviews before they flash, switch to classic Web-only results (udm=14), block spam domains in 1 click, and route !bang search shortcuts natively in Safari for Mac, iPhone, and iPad.">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Blocker — Clean Web Search for Safari | Hide AI Overviews, udm=14 &amp; Regex Blocklist</title>
+  <meta name="description" content="Hide Google AI Overviews before first paint, force Classic Web Search (udm=14), block spam domains &amp; /regex/ rules, and switch engines inside Safari on Mac, iPhone, and iPad." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/ai-blocker-site/" />
+  <meta property="og:title" content="AI Blocker — Clean Web Search for Safari" />
+  <meta property="og:description" content="Zero-flash AI Overview removal, Classic Web (udm=14), domain &amp; regex blocklist, and Quick Engine Switcher inside Safari — 100% on-device." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://geometry-dash-4all.github.io/ai-blocker-site/" />
+  <meta property="og:image" content="https://geometry-dash-4all.github.io/ai-blocker-site/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AI Blocker — Clean Web Search for Safari" />
+  <meta name="twitter:image" content="https://geometry-dash-4all.github.io/ai-blocker-site/og-image.png" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "AI Blocker: Clean Web Search",
+    "operatingSystem": "macOS, iOS, iPadOS",
+    "applicationCategory": "UtilitiesApplication",
+    "softwareVersion": "1.2.0",
+    "offers": {
+      "@type": "Offer",
+      "price": "2.99",
+      "priceCurrency": "USD"
+    },
+    "url": "https://geometry-dash-4all.github.io/ai-blocker-site/",
+    "image": "https://geometry-dash-4all.github.io/ai-blocker-site/og-image.png",
+    "description": "100% on-device Safari Web Extension and native Companion App that hides AI Overviews across 8+ languages, forces Classic Web Search (udm=14), filters domains and /regex/ patterns, and switches search engines in 1 tap."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does AI Blocker collect or transmit my search queries?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Never. AI Blocker runs 100% locally on your Mac, iPhone, or iPad with zero accounts, zero analytics, and zero external servers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will Classic Web Mode (udm=14) break Google Images, Maps, News, or Videos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. AI Blocker preserves explicit vertical tabs such as Images (tbm=isch or udm=2), News (tbm=nws), Videos (tbm=vid), Shopping, and Maps while redirecting standard web searches and AI Mode (udm=50) to udm=14."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a recurring subscription?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. AI Blocker: Clean Web Search is a one-time Universal Purchase covering macOS, iOS, and iPadOS — including both the Safari Web Extension and native Companion App."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="AI Blocker: Clean Web Search icon" class="brand-img">
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="index.html">
+        <img src="icon.png" alt="AI Blocker icon" />
         <span>AI Blocker</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html#features">Features</a>
-        <a href="index.html#privacy">Privacy</a>
+        <a href="#features">Features</a>
+        <a href="#live-tester">Live Tester</a>
         <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <main>
     <section class="hero">
-      <div class="container hero-inner">
-        <span class="badge">v1.1.0 • Universal for Mac, iPhone &amp; iPad Safari • $2.99 One-Time</span>
-        <h1>Hide AI Overviews &amp; restore fast, clean web search in Safari.</h1>
-        <p class="lead"><strong>AI Blocker: Clean Web Search</strong> removes Google AI Overviews and Google AI Mode (<code>udm=50</code>) before first paint across desktop &amp; mobile (<code>m.google.*</code>), automatically activates classic Web-only results (<code>udm=14</code>), suppresses Bing Copilot, DuckDuckGo AI &amp; Brave AI cards, filters spam domains with 1-tap <code>✕ Hide</code> pills, and routes <code>!bang</code> shortcuts straight to Wikipedia, Reddit, GitHub, YouTube, and Apple Maps. <strong>100% local on your device.</strong></p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="support.html">Safari Setup Guide</a>
-          <a class="btn btn-secondary" href="privacy.html">Read Privacy Commitment</a>
+      <div class="pill">v1.2.0 • Safari Web Extension • Mac, iPhone &amp; iPad</div>
+      <h1>Hide AI Overviews &amp; Restore Classic Web Search in Safari</h1>
+      <p class="lead">
+        AI Blocker removes Google AI Overviews and AI Mode (<code>udm=50</code>) before first paint, forces pure Web links (<code>udm=14</code>), hides AI-slop shopping cards, filters domains &amp; <code>/regex/</code> patterns, and switches search engines in one tap — 100% on-device.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="support.html#install">Set Up in Safari</a>
+        <a class="btn secondary" href="#live-tester">Try Live udm=14 &amp; Regex Tester</a>
+      </div>
+      <div class="trust-bar">
+        <span>✓ 100% On-Device Processing</span>
+        <span>✓ Data Not Collected</span>
+        <span>✓ One-Time Universal Purchase</span>
+        <span>✓ 8 Languages Localized</span>
+      </div>
+    </section>
+
+    <!-- 3-Column App & Extension Screenshot Showcase -->
+    <section class="showcase-grid" aria-label="App and Extension Screenshots">
+      <figure class="card showcase-figure">
+        <img src="assets/preview-1.jpg" alt="AI Blocker 3-tab Safari popup hiding AI Overviews with Classic Web udm=14" loading="lazy" />
+        <figcaption>Clean Search Popup: Blocked AI Count, Mode Indicator &amp; AI-Slop Filter</figcaption>
+      </figure>
+      <figure class="card showcase-figure">
+        <img src="assets/preview-2.jpg" alt="AI Blocker Dark Mode Domain and Regex Rule Builder" loading="lazy" />
+        <figcaption>Site Block Tab: Domain, Wildcard &amp; /Regex/ Rules with Per-Rule Toggles</figcaption>
+      </figure>
+      <figure class="card showcase-figure">
+        <img src="assets/preview-3.jpg" alt="AI Blocker Native Companion App on iPad and iPhone" loading="lazy" />
+        <figcaption>Native Universal Companion App for Mac, iPhone &amp; iPad</figcaption>
+      </figure>
+    </section>
+
+    <div id="features" class="section-head">
+      <h2>Six Clean Search Superpowers Built for Safari</h2>
+      <p>Fast, zero-flash filtering crafted specifically for macOS, iOS, and iPadOS Safari without cloud tracking.</p>
+    </div>
+
+    <section class="grid-3">
+      <article class="card">
+        <div class="card-icon">✦</div>
+        <h3>Zero-Flash AI Overview Blocker</h3>
+        <p>Injects rules at <code>document_start</code> and scans semantic headings in 8+ languages across Google (desktop &amp; <code>m.google.*</code>), Bing Copilot, DuckDuckGo AI, and Brave Leo.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⌖</div>
+        <h3>Classic Web Mode (udm=14)</h3>
+        <p>Automatically appends <code>udm=14</code> and redirects accidental AI Mode (<code>udm=50</code>) to pure web results — while leaving Images, Maps, News, and Videos untouched.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⊘</div>
+        <h3>Domain &amp; /Regex/ Blocklist</h3>
+        <p>Block exact domains (<code>quora.com</code>), wildcards (<code>*.pinterest.com</code>), or regex patterns (<code>/^spam-.*\.example$/i</code>) — or tap <code>✕ Hide</code> on any result with Undo.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⇄</div>
+        <h3>Quick Engine Switcher</h3>
+        <p>Jump straight to Google Web (<code>udm=14</code>), DuckDuckGo, Kagi, Startpage, or Wikipedia (<code>!w</code>) from the popup or the optional floating search pill.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⚡</div>
+        <h3>!Bang Search Shortcuts</h3>
+        <p>Route queries starting or ending with <code>!w</code>, <code>!r</code>, <code>!gh</code>, <code>!yt</code>, <code>!ddg</code>, <code>!k</code>, <code>!mdn</code>, <code>!maps</code>, <code>!sp</code>, or custom triggers with full Unicode &amp; CJK support.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🔒</div>
+        <h3>Private Companion App</h3>
+        <p>Includes the native SwiftUI Companion App with Search Cleaner Lab, JSON rule pack import/export, live URL tester, and Safari Setup — zero accounts or telemetry.</p>
+      </article>
+    </section>
+
+    <!-- Interactive Live udm=14 URL & !Bang Search Tester + Domain Regex Tester -->
+    <section id="live-tester" class="tool-box">
+      <div class="tool-head">
+        <div>
+          <h2>Live <code>udm=14</code> &amp; <code>!Bang</code> Search Tester + Domain Regex Tester</h2>
+          <p style="margin:0;color:var(--muted);">Test how AI Blocker rewrites Google URLs, routes <code>!bang</code> shortcuts, and matches domain or <code>/regex/</code> blocklist rules on-device.</p>
+        </div>
+        <a class="btn secondary sm" href="support.html#install">Safari Setup Guide →</a>
+      </div>
+
+      <div class="tool-split">
+        <!-- Left Panel: udm=14 & !Bang Tester -->
+        <div class="tool-panel">
+          <h3>1. Classic Web (<code>udm=14</code>) &amp; <code>!Bang</code> Tester</h3>
+          <div class="tool-field">
+            <label for="qTestInput">Search Query or Google URL</label>
+            <input id="qTestInput" type="text" value="pour over coffee ratio" placeholder="Try: !w SwiftUI or https://www.google.com/search?q=coffee&udm=50" />
+          </div>
+          <div class="preset-row">
+            <button type="button" class="chip-btn" data-qpreset="pour over coffee ratio">coffee ratio</button>
+            <button type="button" class="chip-btn" data-qpreset="!w SwiftUI NavigationSplitView">!w SwiftUI</button>
+            <button type="button" class="chip-btn" data-qpreset="phở bò hà nội !yt">phở bò !yt</button>
+            <button type="button" class="chip-btn" data-qpreset="https://www.google.com/search?q=cats&tbm=isch">Images (tbm=isch)</button>
+            <button type="button" class="chip-btn" data-qpreset="https://www.google.com/search?q=espresso&udm=50">AI Mode (udm=50)</button>
+          </div>
+          <div class="tool-out" id="qTestOut">Calculating clean search destination…</div>
+        </div>
+
+        <!-- Right Panel: Domain & Regex Rule Tester -->
+        <div class="tool-panel">
+          <h3>2. Domain, Wildcard &amp; <code>/Regex/</code> Rule Tester</h3>
+          <div class="tool-field">
+            <label for="rxRuleInput">Blocklist Rule</label>
+            <input id="rxRuleInput" type="text" value="/^spam-.*\.example$/i" placeholder="site.com, *.pinterest.com, or /^spam-.*\.example$/i" />
+          </div>
+          <div class="tool-field">
+            <label for="rxUrlInput">Candidate Result URL</label>
+            <input id="rxUrlInput" type="text" value="https://spam-hub.example/posts/ai-slop" placeholder="https://fr.pinterest.com/pin/123" />
+          </div>
+          <div class="preset-row">
+            <button type="button" class="chip-btn" data-rpreset="/^spam-.*\.example$/i" data-upreset="https://spam-hub.example/posts/ai-slop">/^spam-.*\.example$/i</button>
+            <button type="button" class="chip-btn" data-rpreset="*.pinterest.com" data-upreset="https://fr.pinterest.com/pin/42">*.pinterest.com</button>
+            <button type="button" class="chip-btn" data-rpreset="/\/ai-generated\//i" data-upreset="https://clean.org/ai-generated/post">/\/ai-generated\//i</button>
+          </div>
+          <div class="tool-out" id="rxTestOut">Testing rule…</div>
         </div>
       </div>
     </section>
 
-    <section id="features" class="section">
-      <div class="container">
-        <h2>Clean web search crafted natively for Safari</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>Zero-Flash AI Overview &amp; AI Mode Blocker</h3>
-            <p>Hides Google AI Overviews on desktop &amp; mobile (<code>m.google.*</code>) across 8+ languages (EN, VI, JA, KO, ES, DE, FR, ZH), hides the AI Mode tab, and suppresses Bing Copilot, DuckDuckGo Duck.ai, and Brave Leo.</p>
-          </article>
-          <article class="card">
-            <h3>Classic Web Mode (udm=14)</h3>
-            <p>Redirects accidental AI Mode (<code>udm=50</code>) and standard Google searches to crisp organic Web links—while safely preserving Images, Maps, News, Videos, Shopping, and explicit tabs.</p>
-          </article>
-          <article class="card">
-            <h3>Domain Blocklist &amp; ✕ Hide Pill</h3>
-            <p>Block exact domains, subdomain wildcards (<code>*.pinterest.com</code>), or <code>/regex/</code> rules—or tap <code>✕ Hide</code> next to any search result with instant Undo.</p>
-          </article>
-          <article class="card">
-            <h3>Custom !Bang Shortcuts</h3>
-            <p>Start or end queries with <code>!w</code>, <code>!r</code>, <code>!gh</code>, <code>!yt</code>, <code>!ddg</code>, <code>!k</code>, <code>!mdn</code>, <code>!maps</code>, or custom triggers—with full Unicode &amp; CJK support.</p>
-          </article>
-        </div>
+    <div class="section-head">
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <section class="faq-grid">
+      <div class="card">
+        <h3>Does AI Blocker track my searches?</h3>
+        <p>No. Every AI Overview filter, <code>udm=14</code> rewrite, blocklist match, and <code>!bang</code> route executes 100% locally in Safari on your Mac, iPhone, or iPad.</p>
+      </div>
+      <div class="card">
+        <h3>Does it break Google Images or Maps?</h3>
+        <p>Never. AI Blocker inspects query parameters and skips explicit vertical tabs like Images (<code>tbm=isch</code>, <code>udm=2</code>), News, Videos, Shopping, and Maps.</p>
+      </div>
+      <div class="card">
+        <h3>What blocklist patterns are supported?</h3>
+        <p>Exact domains (<code>quora.com</code>), subdomain wildcards (<code>*.pinterest.com</code>), and JavaScript/Swift-compatible regular expressions (<code>/^spam-.*\.example$/i</code>) across hostnames and URL paths.</p>
       </div>
     </section>
 
-    <section id="companion" class="section alt">
-      <div class="container">
-        <h2>Complete Native SwiftUI Companion App Included</h2>
-        <p class="sub">Buy once ($2.99 Universal Purchase) for Mac, iPhone, and iPad.</p>
-        <ul class="checklist">
-          <li><strong>Search Cleaner Lab:</strong> Interactively preview AI Overview removal, <code>udm=14</code> URL rewriting, People Also Ask toggling, and spam filtering in real time.</li>
-          <li><strong>Domain Blocklist Studio:</strong> Apply curated starter packs, test any URL against your active rules, and export or import JSON backups locally.</li>
-          <li><strong>!Bang Shortcut Studio:</strong> Create custom search engine triggers, preview encoded Unicode destination URLs, and jump straight into Safari in 1 tap.</li>
-          <li><strong>Clean Web Stats &amp; Safari Setup:</strong> Track local hidden clutter counters and verify macOS/iOS Safari extension activation in seconds.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="privacy" class="section">
-      <div class="container">
-        <h2>100% On-Device Privacy — Data Not Collected</h2>
-        <p class="sub">Zero accounts. Zero cloud servers. Zero analytics. Zero tracking.</p>
-        <ul class="checklist">
-          <li><strong>Strictly Local Processing:</strong> All AI Overview filtering, <code>udm=14</code> URL rewrites, domain blocklist rules, and <code>!bang</code> routing run exclusively on your Apple device.</li>
-          <li><strong>Scoped Search Permissions:</strong> The Safari extension only requests access on supported search engines—never reading unrelated personal websites.</li>
-          <li><strong>One-Time Universal Purchase:</strong> Full access on Mac, iPhone, and iPad with zero recurring fees or ads.</li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 AI Blocker: Clean Web Search for Safari</span>
-      <div class="footer-links">
+    <footer class="site">
+      <div>
+        <a href="index.html">Home</a>
         <a href="support.html">Support</a>
         <a href="privacy.html">Privacy Policy</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 AI Blocker: Clean Web Search.</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const BANGS = {
+        '!w': { name: 'Wikipedia', template: 'https://en.wikipedia.org/w/index.php?search={q}', home: 'https://en.wikipedia.org/' },
+        '!r': { name: 'Reddit', template: 'https://www.reddit.com/search/?q={q}', home: 'https://www.reddit.com/' },
+        '!gh': { name: 'GitHub', template: 'https://github.com/search?q={q}', home: 'https://github.com/' },
+        '!yt': { name: 'YouTube', template: 'https://www.youtube.com/results?search_query={q}', home: 'https://www.youtube.com/' },
+        '!ddg': { name: 'DuckDuckGo', template: 'https://duckduckgo.com/?q={q}', home: 'https://duckduckgo.com/' },
+        '!k': { name: 'Kagi', template: 'https://kagi.com/search?q={q}', home: 'https://kagi.com/' },
+        '!mdn': { name: 'MDN Docs', template: 'https://developer.mozilla.org/en-US/search?q={q}', home: 'https://developer.mozilla.org/' },
+        '!maps': { name: 'Apple Maps', template: 'https://maps.apple.com/?q={q}', home: 'https://maps.apple.com/' },
+        '!sp': { name: 'Startpage', template: 'https://www.startpage.com/sp/search?query={q}', home: 'https://www.startpage.com/' },
+      };
+
+      const qIn = document.getElementById('qTestInput');
+      const qOut = document.getElementById('qTestOut');
+
+      function runQueryTest() {
+        const raw = (qIn.value || '').trim();
+        if (!raw) {
+          qOut.textContent = 'Enter a search query, !bang shortcut, or Google Search URL to preview.';
+          return;
+        }
+        let targetUrl = raw;
+        if (!/^https?:\/\//i.test(raw)) {
+          const lead = raw.match(/^(![a-z0-9_-]{1,20})(?:\s+([\s\S]*))?$/i);
+          const trail = raw.match(/^([\s\S]*?)\s+(![a-z0-9_-]{1,20})$/i);
+          const hit = (lead && BANGS[lead[1].toLowerCase()]) ? { trig: lead[1].toLowerCase(), q: (lead[2] || '').trim() }
+            : (trail && BANGS[trail[2].toLowerCase()]) ? { trig: trail[2].toLowerCase(), q: (trail[1] || '').trim() }
+            : null;
+          if (hit) {
+            const b = BANGS[hit.trig];
+            const dest = hit.q ? b.template.replace('{q}', encodeURIComponent(hit.q)) : b.home;
+            qOut.innerHTML = `<span class="tone-good">⚡ !Bang Routed (${b.name} ${hit.trig}):</span><br/><code>${dest}</code>`;
+            return;
+          }
+          const clean = `https://www.google.com/search?q=${encodeURIComponent(raw)}&udm=14`;
+          qOut.innerHTML = `<span class="tone-good">✓ Classic Web Mode (udm=14):</span><br/><code>${clean}</code>`;
+          return;
+        }
+
+        try {
+          const u = new URL(raw);
+          const tbm = u.searchParams.get('tbm');
+          const udm = u.searchParams.get('udm');
+          if (tbm) {
+            qOut.innerHTML = `<span class="tone-good">⊘ Explicit Tab Preserved (tbm=${tbm}):</span><br/><code>${u.toString()}</code>`;
+            return;
+          }
+          if (udm === '50') {
+            u.searchParams.set('udm', '14');
+            qOut.innerHTML = `<span class="tone-good">✓ AI Mode (udm=50) → Classic Web (udm=14):</span><br/><code>${u.toString()}</code>`;
+            return;
+          }
+          if (udm && udm !== '14') {
+            qOut.innerHTML = `<span class="tone-good">⊘ Vertical Tab Preserved (udm=${udm}):</span><br/><code>${u.toString()}</code>`;
+            return;
+          }
+          u.searchParams.set('udm', '14');
+          qOut.innerHTML = `<span class="tone-good">✓ Classic Web Mode Active (udm=14):</span><br/><code>${u.toString()}</code>`;
+        } catch {
+          qOut.innerHTML = '<span class="tone-danger">Invalid URL syntax.</span>';
+        }
+      }
+
+      qIn.addEventListener('input', runQueryTest);
+      document.querySelectorAll('[data-qpreset]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          qIn.value = btn.getAttribute('data-qpreset');
+          runQueryTest();
+        });
+      });
+      runQueryTest();
+
+      const rxRule = document.getElementById('rxRuleInput');
+      const rxUrl = document.getElementById('rxUrlInput');
+      const rxOut = document.getElementById('rxTestOut');
+
+      function runRegexTest() {
+        const rule = (rxRule.value || '').trim();
+        const url = (rxUrl.value || '').trim();
+        if (!rule || !url) {
+          rxOut.textContent = 'Enter both a rule and a candidate URL to test.';
+          return;
+        }
+        let host = '';
+        let full = url;
+        try {
+          const withProto = /^https?:\/\//i.test(url) ? url : 'https://' + url;
+          const u = new URL(withProto);
+          host = u.hostname.toLowerCase();
+          full = u.toString();
+        } catch {
+          rxOut.innerHTML = '<span class="tone-danger">Enter a valid URL or hostname.</span>';
+          return;
+        }
+
+        const rxMatch = rule.match(/^\/(.+)\/([a-z]*)$/i);
+        if (rxMatch) {
+          try {
+            const flags = (rxMatch[2] || 'i').replace(/[^im]/g, '') || 'i';
+            const rx = new RegExp(rxMatch[1], flags);
+            const matched = rx.test(full) || rx.test(host);
+            rxOut.innerHTML = matched
+              ? `<span class="tone-danger">⊘ BLOCKED by Regex Rule:</span> <code>${rule}</code> matched <code>${host}</code>`
+              : `<span class="tone-good">✓ ALLOWED:</span> <code>${rule}</code> did not match <code>${full}</code>`;
+          } catch {
+            rxOut.innerHTML = '<span class="tone-danger">Invalid /regex/ syntax.</span>';
+          }
+          return;
+        }
+
+        const lower = rule.toLowerCase();
+        let matched = false;
+        if (lower.startsWith('*.')) {
+          const base = lower.slice(2);
+          matched = host === base || host.endsWith('.' + base);
+        } else {
+          const bareHost = host.replace(/^www\./, '');
+          const bareRule = lower.replace(/^www\./, '');
+          matched = host === lower || bareHost === bareRule;
+        }
+        rxOut.innerHTML = matched
+          ? `<span class="tone-danger">⊘ BLOCKED by Rule:</span> <code>${rule}</code> matched <code>${host}</code>`
+          : `<span class="tone-good">✓ ALLOWED:</span> <code>${rule}</code> did not match <code>${host}</code>`;
+      }
+
+      rxRule.addEventListener('input', runRegexTest);
+      rxUrl.addEventListener('input', runRegexTest);
+      document.querySelectorAll('[data-rpreset]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          rxRule.value = btn.getAttribute('data-rpreset');
+          rxUrl.value = btn.getAttribute('data-upreset');
+          runRegexTest();
+        });
+      });
+      runRegexTest();
+    })();
+  </script>
 </body>
 </html>

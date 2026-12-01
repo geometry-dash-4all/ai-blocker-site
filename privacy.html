@@ -1,58 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — AI Blocker: Clean Web Search for Safari</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — AI Blocker: Clean Web Search</title>
+  <meta name="description" content="Privacy Policy for AI Blocker: Clean Web Search for Safari on macOS, iOS, and iPadOS. Data Not Collected — 100% on-device." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/ai-blocker-site/privacy.html" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="AI Blocker: Clean Web Search icon" class="brand-img">
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="index.html">
+        <img src="icon.png" alt="AI Blocker icon" />
         <span>AI Blocker</span>
       </a>
       <nav class="nav-links">
         <a href="index.html">Home</a>
         <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html" class="active">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
+  </div>
 
-  <main class="section">
-    <div class="container prose">
-      <h1>Privacy Policy — AI Blocker: Clean Web Search</h1>
-      <p><strong>Effective Date:</strong> December 1, 2026</p>
+  <main class="prose">
+    <div class="prose-card">
+      <h1>Privacy Policy</h1>
+      <p><strong>Effective date:</strong> December 1, 2026</p>
+      <p><strong>Summary:</strong> AI Blocker: Clean Web Search does not collect, transmit, sell, or share any personal data. All AI Overview filtering, Classic Web (<code>udm=14</code>) URL rewrites, domain &amp; regex blocklist matching, and <code>!bang</code> routing run 100% locally on your Mac, iPhone, or iPad.</p>
 
-      <h2>Summary: Data Not Collected</h2>
-      <p><strong>AI Blocker: Clean Web Search</strong> does not collect, transmit, sell, rent, or share any personal data, search queries, browsing history, blocked domain lists, custom <code>!bang</code> shortcuts, or usage analytics. Every feature operates <strong>100% locally on your Apple device</strong>.</p>
+      <h2>1. Data We Collect</h2>
+      <p>None. AI Blocker collects zero personal information, zero search queries, zero browsing history, zero analytics, zero crash telemetry, and zero advertising identifiers. No account or login is required.</p>
 
-      <h2>What Stays Strictly On Your Device</h2>
+      <h2>2. On-Device Processing</h2>
+      <p>All anti-flash CSS injection, semantic AI Overview detection, AI-slop card filtering, and blocklist rules execute strictly inside your local Safari session and Apple WebKit container. No URLs or search terms are ever transmitted to developer servers or third-party APIs.</p>
+
+      <h2>3. Local Storage on Your Device</h2>
       <ul>
-        <li><strong>Filter Preferences &amp; Blocklist Rules:</strong> Saved exclusively in Safari's local extension storage (<code>browser.storage.local</code>) and your device's local app container (<code>UserDefaults</code>) when using the native SwiftUI companion app.</li>
-        <li><strong>Search Cleaning &amp; udm=14 Rewrites:</strong> AI Overview detection, Classic Web URL transformations, domain matching, and <code>!bang</code> parsing happen purely inside your local browser session. Search terms are never sent to any developer server.</li>
-        <li><strong>JSON Rule Backups:</strong> Blocklist and custom shortcut backups are written to or read from files strictly when you explicitly trigger Export or Import.</li>
+        <li><strong>Filter Preferences &amp; Blocklist Rules:</strong> Your toggles, active/paused domain and <code>/regex/</code> rules, and local blocked counters stay inside <code>browser.storage.local</code> and your device's private <code>UserDefaults</code> container.</li>
+        <li><strong>JSON Rule Backups:</strong> Backup files are exported or imported only when you explicitly select a file in the Companion App.</li>
       </ul>
 
-      <h2>Third-Party Services &amp; Tracking</h2>
-      <p>AI Blocker: Clean Web Search contains zero third-party SDKs, zero analytics trackers, zero advertising networks, and zero remote telemetry connections. When you use a <code>!bang</code> shortcut, Safari navigates directly to the destination search engine you selected (such as Wikipedia, GitHub, Reddit, or Apple Maps).</p>
+      <h2>4. Scoped Safari Permissions</h2>
+      <p>AI Blocker requests only <code>storage</code>, <code>activeTab</code>, <code>scripting</code>, <code>nativeMessaging</code>, and <code>contextMenus</code>, with content scripts scoped strictly to supported search engines. When you choose a Quick Engine Switcher option or <code>!bang</code> shortcut, Safari navigates directly to your selected search engine.</p>
 
-      <h2>Contact</h2>
-      <p>If you have any questions regarding this Privacy Policy, please reach us via our support tracker:<br>
-      <a href="https://github.com/geometry-dash-4all/ai-blocker-site/issues/new" rel="noopener">Contact AI Blocker Support on GitHub →</a></p>
+      <h2>5. Contact</h2>
+      <p>Questions about privacy? Reach us anytime via our <a href="https://github.com/geometry-dash-4all/ai-blocker-site/issues/new" rel="noopener">GitHub Support Tracker</a> or visit our <a href="support.html">Support Page</a>.</p>
     </div>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 AI Blocker: Clean Web Search for Safari</span>
-      <div class="footer-links">
+  <div class="wrap">
+    <footer class="site">
+      <div>
         <a href="index.html">Home</a>
         <a href="support.html">Support</a>
+        <a href="https://github.com/geometry-dash-4all/ai-blocker-site/issues/new" rel="noopener">Support Tracker</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 AI Blocker: Clean Web Search.</div>
+    </footer>
+  </div>
 </body>
 </html>

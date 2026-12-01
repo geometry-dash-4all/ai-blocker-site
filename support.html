@@ -1,79 +1,74 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support — AI Blocker: Clean Web Search for Safari</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &amp; Safari Setup — AI Blocker: Clean Web Search</title>
+  <meta name="description" content="Setup guide and support for AI Blocker: Clean Web Search for Safari on Mac, iPhone, and iPad." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/ai-blocker-site/support.html" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="AI Blocker: Clean Web Search icon" class="brand-img">
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="index.html">
+        <img src="icon.png" alt="AI Blocker icon" />
         <span>AI Blocker</span>
       </a>
       <nav class="nav-links">
         <a href="index.html">Home</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="index.html#live-tester">Live Tester</a>
+        <a href="support.html" class="active">Support</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
+  </div>
 
-  <main class="section">
-    <div class="container prose">
-      <h1>AI Blocker: Clean Web Search — Support &amp; Setup</h1>
-      <p>Follow the quick steps below to enable <strong>AI Blocker: Clean Web Search</strong> in Safari on Mac, iPhone, or iPad, or reach out anytime through our support tracker.</p>
+  <main class="prose" id="install">
+    <div class="prose-card">
+      <h1>Support &amp; Safari Setup</h1>
+      <p>Follow the steps below to enable <strong>AI Blocker: Clean Web Search</strong> in Safari on Mac, iPhone, or iPad, or report a search selector update.</p>
 
-      <h2>Enable in Safari on Mac</h2>
+      <h2>Enable AI Blocker on Mac (macOS Safari)</h2>
       <ol>
-        <li>Open <strong>AI Blocker</strong> from Applications and select the <strong>Safari Setup</strong> tab.</li>
-        <li>Click <strong>Open Safari Extension Settings</strong> and check the box next to <strong>AI Blocker: Clean Web Search</strong>.</li>
-        <li>Grant website access for Google Search (and optionally Bing, DuckDuckGo, and Brave Search) so AI Overviews can be removed before first paint.</li>
+        <li>Open <strong>AI Blocker</strong> from your Applications folder and select the <strong>Safari Setup</strong> tab.</li>
+        <li>Click <strong>Open Safari Extension Settings</strong> and enable <strong>AI Blocker: Clean Web Search</strong>.</li>
+        <li>Allow website access on Google, Bing, DuckDuckGo, and Brave Search so AI Overviews are blocked before first paint.</li>
       </ol>
 
-      <h2>Enable in Safari on iPhone &amp; iPad</h2>
+      <h2>Enable AI Blocker on iPhone &amp; iPad (iOS / iPadOS Safari)</h2>
       <ol>
-        <li>Open <strong>Settings → Apps → Safari → Extensions</strong>.</li>
-        <li>Tap <strong>AI Blocker: Clean Web Search</strong> and switch <strong>Allow Extension</strong> ON.</li>
-        <li>Under Permissions, choose <strong>Allow</strong> for Google, Bing, DuckDuckGo, and Brave Search.</li>
-        <li>In Safari, tap the Extensions icon in the address bar anytime to toggle AI Overviews, Classic Web Mode (<code>udm=14</code>), domain rules, or <code>!bang</code> shortcuts.</li>
+        <li>Open Apple <strong>Settings</strong> → <strong>Apps</strong> → <strong>Safari</strong> → <strong>Extensions</strong>.</li>
+        <li>Tap <strong>AI Blocker: Clean Web Search</strong> and toggle <strong>Allow Extension</strong> ON.</li>
+        <li>Tap <strong>Allow</strong> for Google, Bing, DuckDuckGo, and Brave Search.</li>
+        <li>In Safari, tap the Extensions icon in the address bar anytime to open the 3-tab popup (<strong>Clean Search</strong>, <strong>Site Block</strong>, and <strong>Engines</strong>).</li>
       </ol>
 
       <h2>Keyboard Shortcuts (macOS Safari)</h2>
       <ul>
-        <li><strong>Option + Shift + A</strong> — Enable or pause AI Blocker cleanly.</li>
+        <li><strong>Option + Shift + A</strong> — Enable or pause AI Blocker.</li>
         <li><strong>Option + Shift + W</strong> — Toggle Classic Web Mode (<code>udm=14</code>).</li>
       </ul>
 
-      <h2>Frequently Asked Questions</h2>
-      <h3>Will Classic Web Mode (udm=14) break Google Images, Maps, News, or Videos?</h3>
-      <p>No. AI Blocker inspects every query carefully and skips URLs containing <code>tbm=isch</code>, <code>tbm=nws</code>, <code>tbm=vid</code>, <code>tbm=shop</code>, Maps routes, or any explicit <code>udm</code> tab switch.</p>
-
-      <h3>What domain blocklist formats are supported?</h3>
-      <p>You can block exact domains (<code>quora.com</code>), wildcard subdomains (<code>*.pinterest.com</code>), or safe regular expressions (<code>/content-farm\d*\./i</code>). You can also click the inline <strong>✕ Hide</strong> pill next to any search result and undo immediately if needed, or tap <strong>Manage Blocklist &amp; !Bangs in App</strong> from the Safari toolbar popup.</p>
-
-      <h3>How do !bang shortcuts work?</h3>
-      <p>Include a trigger at the beginning or end of any search query—for example, <code>!w SwiftUI</code> or <code>phở bò hà nội !yt</code>—and AI Blocker routes you directly to Wikipedia, Reddit (<code>!r</code>), GitHub (<code>!gh</code>), YouTube (<code>!yt</code>), DuckDuckGo (<code>!ddg</code>), Kagi (<code>!k</code>), MDN (<code>!mdn</code>), Apple Maps (<code>!maps</code>), or your own custom shortcuts.</p>
-
-      <h3>Does AI Blocker collect any search queries or browsing history?</h3>
-      <p>No. Every feature runs 100% locally on your Apple device with zero external servers, zero accounts, and zero analytics.</p>
+      <h2>Domain, Wildcard &amp; /Regex/ Rules</h2>
+      <p>In the <strong>Site Block</strong> tab or native Companion App, enter exact domains (<code>quora.com</code>), subdomain wildcards (<code>*.pinterest.com</code>), or regex patterns (<code>/^spam-.*\.example$/i</code>). Each rule has an individual on/off switch and Delete button.</p>
 
       <h2>Contact Support</h2>
-      <p>Have a question, bug report, or search engine selector update request? Open an issue on our official support page:<br>
+      <p>Need selector updates or help? Open an issue on our official support tracker:<br />
       <a href="https://github.com/geometry-dash-4all/ai-blocker-site/issues/new" rel="noopener">Submit a Support Issue on GitHub →</a></p>
     </div>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 AI Blocker: Clean Web Search for Safari</span>
-      <div class="footer-links">
+  <div class="wrap">
+    <footer class="site">
+      <div>
         <a href="index.html">Home</a>
         <a href="privacy.html">Privacy Policy</a>
+        <a href="https://github.com/geometry-dash-4all/ai-blocker-site/issues/new" rel="noopener">Support Tracker</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 AI Blocker: Clean Web Search.</div>
+    </footer>
+  </div>
 </body>
 </html>
